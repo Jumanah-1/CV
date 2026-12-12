@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jumanah Alotaibi • Pixel Journey</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="home">
+        <div id="menu">
+          <h1 aria-label="Jumanah Alotaibi"></h1>
+          <p>
+            Computer Science Student<br />Artificial Intelligence &amp; Machine
+            Learning
+          </p>
+          <button id="start"><span>▶︎</span> START</button><br />
+          <button id="quick">Explore</button> <button id="cv">Quick CV</button>
+        </div>
+        <img src="assets/player.webp" id="player" alt="Jumanah waving" />
+        <button id="cat" aria-label="Pet the cat">
+          <img src="assets/cat.webp" alt="" />
+        </button>
+        <div id="intro" hidden>
+          <strong>★ JUMANAH</strong>
+          <p id="story"></p>
+          <button id="go">Explore My World</button>
+          <button id="skip">Skip</button>
+        </div>
+      </section>
+      <section id="world" hidden>
+        <header>
+          <button id="back" aria-label="Back home">◀</button> YOUR JOURNEY
+          <b id="level" aria-live="polite"></b>
+        </header>
+        <div id="chart">
+          <div id="base" aria-hidden="true">★</div>
+          <div id="party" aria-hidden="true">
+            <img src="assets/player.webp" alt="" /><img
+              src="assets/cat.webp"
+              alt=""
+            />
+          </div>
+        </div>
+        <nav aria-label="Portfolio"></nav>
+      </section>
+      <dialog aria-labelledby="heading">
+        <button id="close" aria-label="Close">×</button>
+        <div id="info"></div>
+        <footer></footer>
+      </dialog>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
