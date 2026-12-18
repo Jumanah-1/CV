@@ -440,7 +440,7 @@ function trophies(tab = "Certificates") {
   });
 }
 const links =
-  '<div class="links"><a href="mailto:jumn0700@gmail.com">jumn0700@gmail.com</a><a href="https://github.com/Jumanah-1" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/jumanah-alotaibi-81113a333/" target="_blank" rel="noopener">LinkedIn</a></div>';
+  '<div class="links"><a href="mailto:jumanah.m.alotaibi@gmail.com">jumanah.m.alotaibi@gmail.com</a><a href="https://github.com/Jumanah-1" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/jumanah-alotaibi-81113a333/" target="_blank" rel="noopener">LinkedIn</a></div>';
 const bio =
   '<div class="portrait"><img src="assets/player.webp" alt=""><div><strong>Jumanah Alotaibi</strong><br>Computer Science Student</div></div><h3>About me</h3><p>I like breaking complex problems into smaller steps and automating repetitive work. My goal is to become an AI engineer and build tools that make everyday tasks easier.</p><h3>Education</h3><p>Bachelor’s in Computer Science<br>Shaqra University · 2024 – 2028 (expected)</p>';
 const skills = {
@@ -599,7 +599,7 @@ function profile() {
 }
 function contact(back) {
   const cards = [
-    ["Email", "jumn0700@gmail.com", "mailto:jumn0700@gmail.com"],
+    ["Email", "jumanah.m.alotaibi@gmail.com", "mailto:jumanah.m.alotaibi@gmail.com"],
     [
       "LinkedIn",
       "Jumanah Alotaibi",
